@@ -1,0 +1,26 @@
+{
+  "name": "morphe-apk-mitm-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    "./core": "./src/core/index.js",
+    "./patches/apk-mitm": "./src/patches/apk-mitm/index.js"
+  },
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@fontsource/dm-mono": "^6.0.0",
+    "@fontsource/dm-sans": "^6.0.0",
+    "@fontsource/space-grotesk": "^6.0.1",
+    "apk_sign_ts": "1.0.1",
+    "fflate": "^0.8.4",
+    "node-forge": "1.5.0"
+  },
+  "devDependencies": {
+    "vite": "^7.3.0"
+  }
+}

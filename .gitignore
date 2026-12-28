@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.local-tests/
+*.apk
+*.apks
+*.apkm
+*.xapk
+*.jks
+*.keystore
+*.pem
+*.der
+!test/fixtures/minimal.apk
